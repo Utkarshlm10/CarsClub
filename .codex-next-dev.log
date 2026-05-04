@@ -1,0 +1,29 @@
+
+> auto-best@0.1.0 dev
+> next dev --hostname 127.0.0.1 --port 3000
+
+▲ Next.js 16.2.4 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+- Environments: .env.local
+✓ Ready in 425ms
+
+ GET / 200 in 381ms (next.js: 135ms, application-code: 246ms)
+ GET / 200 in 36ms (next.js: 2ms, application-code: 34ms)
+ GET / 200 in 55ms (next.js: 6ms, application-code: 48ms)
+ GET / 200 in 52ms (next.js: 5ms, application-code: 46ms)
+✓ Compiled in 106ms
+ GET / 200 in 115ms (next.js: 45ms, application-code: 71ms)
+ GET / 200 in 39ms (next.js: 5ms, application-code: 34ms)
+ GET / 200 in 167ms (next.js: 3ms, application-code: 163ms)
+ GET / 200 in 47ms (next.js: 3ms, application-code: 44ms)
+✓ Compiled in 239ms
+ GET / 200 in 186ms (next.js: 56ms, application-code: 129ms)
+ GET / 200 in 89ms (next.js: 10ms, application-code: 79ms)
+ GET / 200 in 36ms (next.js: 6ms, application-code: 30ms)
+ GET /? 200 in 218ms (next.js: 2ms, application-code: 216ms)
+ GET / 200 in 32ms (next.js: 3ms, application-code: 29ms)
+ GET /? 200 in 29ms (next.js: 1769µs, application-code: 27ms)
+✓ Compiled in 75ms
+✓ Compiled in 106ms
+[?25h
